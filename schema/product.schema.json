@@ -1,0 +1,15 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Product listing",
+    "type": "object",
+    "required": ["name", "category", "repo", "branch", "description"],
+    "additionalProperties": false,
+    "properties": {
+        "name": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Also the file name (products/<name>.json) and the checkout directory name." },
+        "category": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Folder under products/ in the workspace: internal, commercial, open-source, experimental, ..." },
+        "repo": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$", "description": "GitHub owner/repo." },
+        "branch": { "type": "string", "description": "Branch the workspace checks out." },
+        "description": { "type": "string" },
+        "status": { "enum": ["active", "archived"], "default": "active" }
+    }
+}

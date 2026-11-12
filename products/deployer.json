@@ -1,0 +1,8 @@
+{
+    "name": "deployer",
+    "category": "internal",
+    "repo": "n0safe-labs/deployer",
+    "branch": "rewrite-v3",
+    "description": "The Deployer platform: self-hosted deployments on Docker Swarm.",
+    "status": "active"
+}

@@ -1,0 +1,8 @@
+{
+    "name": "agent-platform",
+    "category": "internal",
+    "repo": "n0safe-labs/agent-platform",
+    "branch": "main",
+    "description": "Self-hosted coding-agent orchestration: GitHub issues to durable jobs to Docker-isolated agent workers.",
+    "status": "active"
+}
